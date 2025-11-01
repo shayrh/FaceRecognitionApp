@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FaceID Local</string>
+    <string name="captures_title">Captures</string>
+</resources>

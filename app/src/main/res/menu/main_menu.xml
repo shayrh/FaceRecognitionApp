@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_identities"
+        android:title="Identities"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_settings"
+        android:title="Settings"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_captures"
+        android:title="Captures"
+        android:showAsAction="never" />
+    <item
+        android:id="@+id/action_lock"
+        android:title="Lock"
+        android:showAsAction="never" />
+</menu>
